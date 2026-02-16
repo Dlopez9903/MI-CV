@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - [López Jiménez Diego Abraham]</title>
+    <!-- DESAFÍO PLUS: Añadir favicon aquí -->
+</head>
+<body>
+
+    <!-- ====================
+         HEADER: Tu nombre y título profesional
+         ==================== -->
+    <header>
+        <!-- COMPLETAR: Tu nombre completo -->
+        <h1>López Jiménez Diego Abraham</h1>
+
+        <!-- COMPLETAR: Tu título profesional o lo que estudias -->
+        <p>Estudiante de Ingeniería en Software</p>
+    </header>
+
+    <!-- ====================
+         MAIN: Contenido principal del CV
+         ==================== -->
+    <main>
+
+        <!-- SECCIÓN: Sobre Mí -->
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+
+            <!-- COMPLETAR: Breve descripción de ti (2-4 líneas) -->
+            <p>
+                Soy estudiante de Ingeniería en software, estoy cursando el 4 semestre.
+                Mis metas por lo pronto son el poder terminar mi carrera satisfactoriamente, además poder enfocarme en encontrar en que trabajaré, por cual rama de la programación me iré.
+                De momento la programación de videojuegos me llama la atención, el poder crear algo que me apasiona suena bien.
+                Otra cosa seria la creación de páginas web para compañías grandes, así como también darle su respectivo mantenimiento y estarla monitoreando.
+
+
+            <!-- OPCIONAL: Segundo párrafo si necesitas más espacio -->
+            
+        </section>
+
+        <!-- SECCIÓN: Experiencia / Educación -->
+        <section id="experiencia">
+            <h2>Experiencia y Educación</h2>
+
+            <!-- Usamos una lista desordenada para items -->
+            <ul>
+                <!-- COMPLETAR: Item 1 -->
+                <li>
+                    <strong>Bachillerato</strong> - 2020-2023
+                    <br>
+                    Curse mi bachillerato general adquiriendo los conocimeintos generales pero no orientados en algunas profesión.
+                </li>
+
+                <!-- COMPLETAR: Item 2 -->
+                <li>
+                    <strong>Ingeniería de software</strong> - 2024-
+                    <br>
+                    Cursando la carrera...
+                </li>
+                </li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: Habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <!-- COMPLETAR: Lista de habilidades -->
+            <ul>
+                <li>Trabajo en equipo</li>
+                <li>Puntualidad</li>
+                <li>Responsabilidad</li>
+                <li>Honestidad</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: Contacto (Formulario) -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <!-- 
+                FORMULARIO HTML5 CON VALIDACIÓN NATIVA
+                Nota: Esto no envía emails aún (necesita backend), 
+                pero valida que los datos sean correctos
+            -->
+            <form action="#" method="post">
+
+                <!-- Campo de Email con validación automática -->
+                <p>
+                    <label for="email">Tu Email:</label><br>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+                </p>
+
+                <!-- Campo de Nombre (requerido) -->
+                <p>
+                    <label for="nombre">Tu Nombre:</label><br>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        name="nombre" 
+                        placeholder="¿Quién eres?"
+                        required
+                        minlength="2"
+                    >
+                </p>
+
+                <!-- Campo de Mensaje -->
+                <p>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        rows="4" 
+                        cols="50"
+                        placeholder="Escribe tu mensaje aquí..."
+                        required
+                        minlength="10"
+                    ></textarea>
+                </p>
+
+                <!-- Botón de envío -->
+                <button type="submit">Enviar Mensaje</button>
+
+            </form>
+
+            <!-- Información de contacto directo -->
+            <p>
+                <strong>Email directo:</strong>dlopez64@ucol.mx<br>
+                <strong>Teléfono:</strong> 312 140 2206
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ====================
+         FOOTER: Pie de página
+         ==================== -->
+    <footer>
+        <p>&copy; 2026 Diego Abraham López Jiménez. CV creado con HTML5.</p>
+
+        <!-- OPCIONAL: Enlace a tu GitHub -->
+        <p>
+            <a href="https://github.com/[TU-USUARIO]" target="_blank">
+                Ver mi GitHub
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
